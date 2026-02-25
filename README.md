@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 ---
 
@@ -256,3 +257,6 @@ This project demonstrates practical full-stack development skills including:
 The application is stable, functional, and production-ready as per assignment requirements.
 
 ---
+=======
+# hrms
+>>>>>>> 4c922777bdb495273d7321dbfef81b0df757faae
