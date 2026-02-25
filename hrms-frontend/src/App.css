@@ -1,0 +1,301 @@
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* ========== LAYOUT ========== */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  background: white;
+  padding: 15px 25px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.content {
+  padding: 25px;
+  overflow-y: auto;
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  width: 240px;
+  background: #0f766e;
+  color: white;
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  margin-bottom: 40px;
+  padding-left: 10px;
+}
+
+.sidebar-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #ccfbf1;
+  transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+  background-color: #115e59;
+  color: white;
+}
+
+.sidebar-link.active {
+  background-color: #4338ca;
+  color: white;
+}
+
+.icon {
+  font-size: 18px;
+}
+
+/* ========== COMMON CARD ========== */
+.card,
+.datatable-card,
+.form-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+  margin-bottom: 20px;
+}
+
+.card-container {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+/* ========== BUTTONS (UNCHANGED) ========== */
+button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background-color: #1e40af;
+}
+
+.clear-btn {
+  background-color: #6b7280;
+}
+
+.clear-btn:hover {
+  background-color: #4b5563;
+}
+
+/* ========== FLEX UTILITY ========== */
+.flex {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin: 15px 0px;
+}
+
+/* ========== PAGE HEADER ========== */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* ========== STATUS BADGES ========== */
+.status-present {
+  color: white;
+  background: #16a34a;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status-absent {
+  color: white;
+  background: #dc2626;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* ========== DASHBOARD ========== */
+.dashboard-wrapper {
+  display: flex;
+  gap: 25px;
+}
+
+.dashboard-card {
+  flex: 1;
+  padding: 25px;
+  border-radius: 15px;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.dashboard-card.blue {
+  background: linear-gradient(135deg, #4f46e5, #3730a3);
+}
+
+.dashboard-card.green {
+  background: linear-gradient(135deg, #14b8a6, #0f766e);
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-content h4 {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.card-content h2 {
+  font-size: 32px;
+  margin-top: 8px;
+}
+
+.card-icon {
+  font-size: 40px;
+}
+
+/* ========== ATTENDANCE PAGE ========== */
+.attendance-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-bar input,
+.search-input,
+.form-group input {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: white;
+  color: #1e293b;
+}
+
+.search-input {
+  width: 250px;
+}
+
+.search-input:focus,
+.filter-bar input:focus,
+.form-group input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79,70,229,0.2);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+/* ========== FORM CARD ========== */
+.form-title {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 6px;
+  color: #64748b;
+}
+
+.form-actions {
+  grid-column: span 2;
+  text-align: right;
+}
+
+.form-actions button {
+  padding: 10px 18px;
+  font-weight: 500;
+}
+
+/* ========== MINI LOADER ========== */
+.mini-loader {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border: 3px solid #fff;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
